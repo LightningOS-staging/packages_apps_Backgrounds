@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="lightning_cookie_day" translatable="false">Cookie Day</string>
+    <string name="lightning_cookie_night" translatable="false">Cookie Night</string>
+    <string name="lightning_bloom_day" translatable="false">Bloom Day</string>
+    <string name="lightning_bloom_night" translatable="false">Bloom Night</string>
+    <string name="lightning_pill_day" translatable="false">Pill Day</string>
+    <string name="lightning_pill_night" translatable="false">Pill Night</string>
+    <string name="lightning_clay_garden" translatable="false">Clay Garden</string>
+    <string name="lightning_chrome_loop" translatable="false">Chrome Loop</string>
+    <string name="lightning_pebble_stack" translatable="false">Pebble Stack</string>
+    <string name="lightning_soft_bolt" translatable="false">Soft Bolt</string>
+    <string name="lightning_paper_canyon" translatable="false">Paper Canyon</string>
+    <string name="lightning_paper_lagoon" translatable="false">Paper Lagoon</string>
+    <string name="lightning_paper_bloom" translatable="false">Paper Bloom</string>
+    <string name="lightning_ringed_giant" translatable="false">Ringed Giant</string>
+    <string name="lightning_great_spot" translatable="false">Great Spot</string>
+    <string name="lightning_nebula" translatable="false">Nebula</string>
+    <string name="lightning_rain_lights" translatable="false">Rain Lights</string>
+    <string name="lightning_dandelion" translatable="false">Dandelion</string>
+    <string name="lightning_polar_veil" translatable="false">Polar Veil</string>
+    <string name="lightning_zenith_crown" translatable="false">Zenith Crown</string>
+    <string name="lightning_ember_sky" translatable="false">Ember Sky</string>
+    <string name="lightning_orbit_glow" translatable="false">Orbit Glow</string>
+    <string name="lightning_silk_lights" translatable="false">Silk Lights</string>
+    <string name="lightning_spiral_sky" translatable="false">Spiral Sky</string>
+    <string name="lightning_lavender_dusk" translatable="false">Lavender Dusk</string>
+    <string name="lightning_alpine_glow" translatable="false">Alpine Glow</string>
+    <string name="lightning_tide_line" translatable="false">Tide Line</string>
+    <string name="lightning_silk_dawn" translatable="false">Silk Dawn</string>
+    <string name="lightning_silk_dusk" translatable="false">Silk Dusk</string>
+    <string name="lightning_mint_flow" translatable="false">Mint Flow</string>
+    <string name="lightning_deep_flow" translatable="false">Deep Flow</string>
+    <string name="lightning_ribbon_day" translatable="false">Ribbon Day</string>
+    <string name="lightning_ribbon_night" translatable="false">Ribbon Night</string>
+    <string name="lightning_molten_gold" translatable="false">Molten Gold</string>
+    <string name="lightning_pearl" translatable="false">Pearl</string>
+    <string name="lightning_misty_ranges" translatable="false">Misty Ranges</string>
+    <string name="lightning_dune_light" translatable="false">Dune Light</string>
+    <string name="lightning_sea_sunset" translatable="false">Sea Sunset</string>
+    <string name="lightning_star_mesa" translatable="false">Star Mesa</string>
+    <string name="lightning_neon_threads" translatable="false">Neon Threads</string>
+    <string name="lightning_particle_ring" translatable="false">Particle Ring</string>
+    <string name="lightning_rim_bolt" translatable="false">Rim Bolt</string>
+    <string name="lightning_echo_bolt" translatable="false">Echo Bolt</string>
+    <string name="lightning_eclipse" translatable="false">Eclipse</string>
+    <string name="lightning_cards_dark" translatable="false">Frost Night</string>
+    <string name="lightning_cards_light" translatable="false">Frost Day</string>
+    <string name="lightning_lens_drops" translatable="false">Lens Drops</string>
+    <string name="lightning_halo_rings" translatable="false">Halo Rings</string>
+    <string name="lightning_glass_mark" translatable="false">Glass Mark</string>
+    <string name="lightning_fluted_sun" translatable="false">Fluted Sun</string>
+    <string name="lightning_collection_expressive" translatable="false">Expressive</string>
+    <string name="lightning_collection_soft3d" translatable="false">Soft 3D</string>
+    <string name="lightning_collection_papercut" translatable="false">Papercut</string>
+    <string name="lightning_collection_space" translatable="false">Space</string>
+    <string name="lightning_collection_macro" translatable="false">Macro</string>
+    <string name="lightning_collection_aurora" translatable="false">Aurora</string>
+    <string name="lightning_collection_landscape" translatable="false">Landscape</string>
+    <string name="lightning_collection_liquid" translatable="false">Liquid</string>
+    <string name="lightning_collection_amoled" translatable="false">AMOLED</string>
+    <string name="lightning_collection_glass" translatable="false">Glass</string>
+</resources>

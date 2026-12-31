@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<wallpapers>
+    <category
+        id="lightning_expressive"
+        title="@string/lightning_collection_expressive">
+        <static-wallpaper
+            id="lightning_cookie_day"
+            src="@drawable/lightning_cookie_day"
+            thumbnail="@drawable/lightning_cookie_day_small"
+            title="@string/lightning_cookie_day" />
+        <static-wallpaper
+            id="lightning_cookie_night"
+            src="@drawable/lightning_cookie_night"
+            thumbnail="@drawable/lightning_cookie_night_small"
+            title="@string/lightning_cookie_night" />
+        <static-wallpaper
+            id="lightning_bloom_day"
+            src="@drawable/lightning_bloom_day"
+            thumbnail="@drawable/lightning_bloom_day_small"
+            title="@string/lightning_bloom_day" />
+        <static-wallpaper
+            id="lightning_bloom_night"
+            src="@drawable/lightning_bloom_night"
+            thumbnail="@drawable/lightning_bloom_night_small"
+            title="@string/lightning_bloom_night" />
+        <static-wallpaper
+            id="lightning_pill_day"
+            src="@drawable/lightning_pill_day"
+            thumbnail="@drawable/lightning_pill_day_small"
+            title="@string/lightning_pill_day" />
+        <static-wallpaper
+            id="lightning_pill_night"
+            src="@drawable/lightning_pill_night"
+            thumbnail="@drawable/lightning_pill_night_small"
+            title="@string/lightning_pill_night" />
+    </category>
+    <category
+        id="lightning_soft3d"
+        title="@string/lightning_collection_soft3d">
+        <static-wallpaper
+            id="lightning_clay_garden"
+            src="@drawable/lightning_clay_garden"
+            thumbnail="@drawable/lightning_clay_garden_small"
+            title="@string/lightning_clay_garden" />
+        <static-wallpaper
+            id="lightning_chrome_loop"
+            src="@drawable/lightning_chrome_loop"
+            thumbnail="@drawable/lightning_chrome_loop_small"
+            title="@string/lightning_chrome_loop" />
+        <static-wallpaper
+            id="lightning_pebble_stack"
+            src="@drawable/lightning_pebble_stack"
+            thumbnail="@drawable/lightning_pebble_stack_small"
+            title="@string/lightning_pebble_stack" />
+        <static-wallpaper
+            id="lightning_soft_bolt"
+            src="@drawable/lightning_soft_bolt"
+            thumbnail="@drawable/lightning_soft_bolt_small"
+            title="@string/lightning_soft_bolt" />
+    </category>
+    <category
+        id="lightning_papercut"
+        title="@string/lightning_collection_papercut">
+        <static-wallpaper
+            id="lightning_paper_canyon"
+            src="@drawable/lightning_paper_canyon"
+            thumbnail="@drawable/lightning_paper_canyon_small"
+            title="@string/lightning_paper_canyon" />
+        <static-wallpaper
+            id="lightning_paper_lagoon"
+            src="@drawable/lightning_paper_lagoon"
+            thumbnail="@drawable/lightning_paper_lagoon_small"
+            title="@string/lightning_paper_lagoon" />
+        <static-wallpaper
+            id="lightning_paper_bloom"
+            src="@drawable/lightning_paper_bloom"
+            thumbnail="@drawable/lightning_paper_bloom_small"
+            title="@string/lightning_paper_bloom" />
+    </category>
+    <category
+        id="lightning_space"
+        title="@string/lightning_collection_space">
+        <static-wallpaper
+            id="lightning_ringed_giant"
+            src="@drawable/lightning_ringed_giant"
+            thumbnail="@drawable/lightning_ringed_giant_small"
+            title="@string/lightning_ringed_giant" />
+        <static-wallpaper
+            id="lightning_great_spot"
+            src="@drawable/lightning_great_spot"
+            thumbnail="@drawable/lightning_great_spot_small"
+            title="@string/lightning_great_spot" />
+        <static-wallpaper
+            id="lightning_nebula"
+            src="@drawable/lightning_nebula"
+            thumbnail="@drawable/lightning_nebula_small"
+            title="@string/lightning_nebula" />
+    </category>
+    <category
+        id="lightning_macro"
+        title="@string/lightning_collection_macro">
+        <static-wallpaper
+            id="lightning_rain_lights"
+            src="@drawable/lightning_rain_lights"
+            thumbnail="@drawable/lightning_rain_lights_small"
+            title="@string/lightning_rain_lights" />
+        <static-wallpaper
+            id="lightning_dandelion"
+            src="@drawable/lightning_dandelion"
+            thumbnail="@drawable/lightning_dandelion_small"
+            title="@string/lightning_dandelion" />
+    </category>
+    <category
+        id="lightning_aurora"
+        title="@string/lightning_collection_aurora">
+        <static-wallpaper
+            id="lightning_polar_veil"
+            src="@drawable/lightning_polar_veil"
+            thumbnail="@drawable/lightning_polar_veil_small"
+            title="@string/lightning_polar_veil" />
+        <static-wallpaper
+            id="lightning_zenith_crown"
+            src="@drawable/lightning_zenith_crown"
+            thumbnail="@drawable/lightning_zenith_crown_small"
+            title="@string/lightning_zenith_crown" />
+        <static-wallpaper
+            id="lightning_ember_sky"
+            src="@drawable/lightning_ember_sky"
+            thumbnail="@drawable/lightning_ember_sky_small"
+            title="@string/lightning_ember_sky" />
+        <static-wallpaper
+            id="lightning_orbit_glow"
+            src="@drawable/lightning_orbit_glow"
+            thumbnail="@drawable/lightning_orbit_glow_small"
+            title="@string/lightning_orbit_glow" />
+        <static-wallpaper
+            id="lightning_silk_lights"
+            src="@drawable/lightning_silk_lights"
+            thumbnail="@drawable/lightning_silk_lights_small"
+            title="@string/lightning_silk_lights" />
+        <static-wallpaper
+            id="lightning_spiral_sky"
+            src="@drawable/lightning_spiral_sky"
+            thumbnail="@drawable/lightning_spiral_sky_small"
+            title="@string/lightning_spiral_sky" />
+    </category>
+    <category
+        id="lightning_landscape"
+        title="@string/lightning_collection_landscape">
+        <static-wallpaper
+            id="lightning_lavender_dusk"
+            src="@drawable/lightning_lavender_dusk"
+            thumbnail="@drawable/lightning_lavender_dusk_small"
+            title="@string/lightning_lavender_dusk" />
+        <static-wallpaper
+            id="lightning_alpine_glow"
+            src="@drawable/lightning_alpine_glow"
+            thumbnail="@drawable/lightning_alpine_glow_small"
+            title="@string/lightning_alpine_glow" />
+        <static-wallpaper
+            id="lightning_tide_line"
+            src="@drawable/lightning_tide_line"
+            thumbnail="@drawable/lightning_tide_line_small"
+            title="@string/lightning_tide_line" />
+        <static-wallpaper
+            id="lightning_misty_ranges"
+            src="@drawable/lightning_misty_ranges"
+            thumbnail="@drawable/lightning_misty_ranges_small"
+            title="@string/lightning_misty_ranges" />
+        <static-wallpaper
+            id="lightning_dune_light"
+            src="@drawable/lightning_dune_light"
+            thumbnail="@drawable/lightning_dune_light_small"
+            title="@string/lightning_dune_light" />
+        <static-wallpaper
+            id="lightning_sea_sunset"
+            src="@drawable/lightning_sea_sunset"
+            thumbnail="@drawable/lightning_sea_sunset_small"
+            title="@string/lightning_sea_sunset" />
+        <static-wallpaper
+            id="lightning_star_mesa"
+            src="@drawable/lightning_star_mesa"
+            thumbnail="@drawable/lightning_star_mesa_small"
+            title="@string/lightning_star_mesa" />
+    </category>
+    <category
+        id="lightning_liquid"
+        title="@string/lightning_collection_liquid">
+        <static-wallpaper
+            id="lightning_silk_dawn"
+            src="@drawable/lightning_silk_dawn"
+            thumbnail="@drawable/lightning_silk_dawn_small"
+            title="@string/lightning_silk_dawn" />
+        <static-wallpaper
+            id="lightning_silk_dusk"
+            src="@drawable/lightning_silk_dusk"
+            thumbnail="@drawable/lightning_silk_dusk_small"
+            title="@string/lightning_silk_dusk" />
+        <static-wallpaper
+            id="lightning_mint_flow"
+            src="@drawable/lightning_mint_flow"
+            thumbnail="@drawable/lightning_mint_flow_small"
+            title="@string/lightning_mint_flow" />
+        <static-wallpaper
+            id="lightning_deep_flow"
+            src="@drawable/lightning_deep_flow"
+            thumbnail="@drawable/lightning_deep_flow_small"
+            title="@string/lightning_deep_flow" />
+        <static-wallpaper
+            id="lightning_ribbon_day"
+            src="@drawable/lightning_ribbon_day"
+            thumbnail="@drawable/lightning_ribbon_day_small"
+            title="@string/lightning_ribbon_day" />
+        <static-wallpaper
+            id="lightning_ribbon_night"
+            src="@drawable/lightning_ribbon_night"
+            thumbnail="@drawable/lightning_ribbon_night_small"
+            title="@string/lightning_ribbon_night" />
+        <static-wallpaper
+            id="lightning_molten_gold"
+            src="@drawable/lightning_molten_gold"
+            thumbnail="@drawable/lightning_molten_gold_small"
+            title="@string/lightning_molten_gold" />
+        <static-wallpaper
+            id="lightning_pearl"
+            src="@drawable/lightning_pearl"
+            thumbnail="@drawable/lightning_pearl_small"
+            title="@string/lightning_pearl" />
+    </category>
+    <category
+        id="lightning_amoled"
+        title="@string/lightning_collection_amoled">
+        <static-wallpaper
+            id="lightning_neon_threads"
+            src="@drawable/lightning_neon_threads"
+            thumbnail="@drawable/lightning_neon_threads_small"
+            title="@string/lightning_neon_threads" />
+        <static-wallpaper
+            id="lightning_particle_ring"
+            src="@drawable/lightning_particle_ring"
+            thumbnail="@drawable/lightning_particle_ring_small"
+            title="@string/lightning_particle_ring" />
+        <static-wallpaper
+            id="lightning_rim_bolt"
+            src="@drawable/lightning_rim_bolt"
+            thumbnail="@drawable/lightning_rim_bolt_small"
+            title="@string/lightning_rim_bolt" />
+        <static-wallpaper
+            id="lightning_echo_bolt"
+            src="@drawable/lightning_echo_bolt"
+            thumbnail="@drawable/lightning_echo_bolt_small"
+            title="@string/lightning_echo_bolt" />
+        <static-wallpaper
+            id="lightning_eclipse"
+            src="@drawable/lightning_eclipse"
+            thumbnail="@drawable/lightning_eclipse_small"
+            title="@string/lightning_eclipse" />
+    </category>
+    <category
+        id="lightning_glass"
+        title="@string/lightning_collection_glass">
+        <static-wallpaper
+            id="lightning_cards_dark"
+            src="@drawable/lightning_cards_dark"
+            thumbnail="@drawable/lightning_cards_dark_small"
+            title="@string/lightning_cards_dark" />
+        <static-wallpaper
+            id="lightning_cards_light"
+            src="@drawable/lightning_cards_light"
+            thumbnail="@drawable/lightning_cards_light_small"
+            title="@string/lightning_cards_light" />
+        <static-wallpaper
+            id="lightning_lens_drops"
+            src="@drawable/lightning_lens_drops"
+            thumbnail="@drawable/lightning_lens_drops_small"
+            title="@string/lightning_lens_drops" />
+        <static-wallpaper
+            id="lightning_halo_rings"
+            src="@drawable/lightning_halo_rings"
+            thumbnail="@drawable/lightning_halo_rings_small"
+            title="@string/lightning_halo_rings" />
+        <static-wallpaper
+            id="lightning_glass_mark"
+            src="@drawable/lightning_glass_mark"
+            thumbnail="@drawable/lightning_glass_mark_small"
+            title="@string/lightning_glass_mark" />
+        <static-wallpaper
+            id="lightning_fluted_sun"
+            src="@drawable/lightning_fluted_sun"
+            thumbnail="@drawable/lightning_fluted_sun_small"
+            title="@string/lightning_fluted_sun" />
+    </category>
+</wallpapers>
